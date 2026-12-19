@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/beyondthelinessection.tsx","./src/components/closeupviewer.tsx","./src/components/collectionsection.tsx","./src/components/gallery3dstage.tsx","./src/components/museumnav.tsx","./src/data/artwork.ts","./src/three/museumgalleryscene.ts","./src/three/proceduraltextures.ts"],"version":"5.9.3"}

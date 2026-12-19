@@ -1,0 +1,758 @@
+[
+  {
+    "id": "work-01-sunflower-field",
+    "number": "01",
+    "label": "Work 01",
+    "sourceFile": "1.jpeg",
+    "src": "/artwork/work-01-sunflower-field.jpg",
+    "thumbSrc": "/artwork/thumbs/work-01-sunflower-field.jpg",
+    "alt": "Hand-painted landscape with two figures reaching across golden sunflowers beneath a blue sky, green hills, and calligraphic lettering",
+    "room": "featured",
+    "frame": "gold",
+    "mediumNote": "Painted surface",
+    "width": 1306,
+    "height": 904,
+    "aspectRatio": 1.4447,
+    "orientation": "Landscape",
+    "palette": [
+      "#9f9e62",
+      "#698f96",
+      "#3d7156",
+      "#235134"
+    ],
+    "wallPos": {
+      "x": 0.0,
+      "y": 2.15,
+      "z": -3.49,
+      "rotY": 0.0,
+      "maxH": 2.42,
+      "maxW": 3.55
+    }
+  },
+  {
+    "id": "work-02-cultural-map",
+    "number": "02",
+    "label": "Work 02",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.31 (1).jpeg",
+    "src": "/artwork/work-02-cultural-map.jpg",
+    "thumbSrc": "/artwork/thumbs/work-02-cultural-map.jpg",
+    "alt": "Colored pencil map collage depicting monuments, dancers, lotus, tiger, tricolor flag, and handwritten Hindi lettering",
+    "room": "featured",
+    "frame": "brass-thin",
+    "mediumNote": "Colored pencil on paper",
+    "width": 1280,
+    "height": 960,
+    "aspectRatio": 1.3333,
+    "orientation": "Landscape",
+    "palette": [
+      "#c6c8c8",
+      "#b7b7b7",
+      "#9d9d90",
+      "#7c6553"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -0.3,
+      "rotY": -1.5708,
+      "maxH": 2.18,
+      "maxW": 3.05
+    }
+  },
+  {
+    "id": "work-03-devotional-crimson",
+    "number": "03",
+    "label": "Work 03",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.29.25.jpeg",
+    "src": "/artwork/work-03-devotional-crimson.jpg",
+    "thumbSrc": "/artwork/thumbs/work-03-devotional-crimson.jpg",
+    "alt": "Charcoal, crimson, and gold devotional drawing depicting a multi-armed goddess behind a meditating figure with hand-lettered poster text",
+    "room": "sacred",
+    "frame": "gold",
+    "mediumNote": "Graphite, crimson & gold on paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#b78b5c",
+      "#87613e",
+      "#6c4429",
+      "#3e291b"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -10.0,
+      "rotY": 1.5708,
+      "maxH": 2.38,
+      "maxW": 1.9
+    },
+    "alternateState": {
+      "label": "Earlier unlettered state",
+      "src": "/artwork/work-03-alt-unlettered.jpg",
+      "width": 960,
+      "height": 1280
+    }
+  },
+  {
+    "id": "work-04-cerulean-lingam",
+    "number": "04",
+    "label": "Work 04",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.34.20.jpeg",
+    "src": "/artwork/work-04-cerulean-lingam.jpg",
+    "thumbSrc": "/artwork/thumbs/work-04-cerulean-lingam.jpg",
+    "alt": "Cerulean blue and charcoal pastel drawing of a Shiva Lingam beneath a luminous blue moon, hanging temple bells, and water reflection",
+    "room": "sacred",
+    "frame": "charcoal",
+    "mediumNote": "Pastel on paper",
+    "width": 1049,
+    "height": 1280,
+    "aspectRatio": 0.8195,
+    "orientation": "Portrait",
+    "palette": [
+      "#5bb1c5",
+      "#0a9dbf",
+      "#2a728d",
+      "#3b4649"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -10.0,
+      "rotY": -1.5708,
+      "maxH": 2.32,
+      "maxW": 1.95
+    }
+  },
+  {
+    "id": "work-05-five-faced-deity",
+    "number": "05",
+    "label": "Work 05",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.26 (1).jpeg",
+    "src": "/artwork/work-05-five-faced-deity.jpg",
+    "thumbSrc": "/artwork/thumbs/work-05-five-faced-deity.jpg",
+    "alt": "Detailed graphite drawing of a five-faced goddess seated on a lotus blossom holding traditional emblems",
+    "room": "sacred",
+    "frame": "walnut",
+    "mediumNote": "Graphite on paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#c4ccd2",
+      "#959598",
+      "#6c6056",
+      "#4e3d2e"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -13.7,
+      "rotY": 1.5708,
+      "maxH": 2.36,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-06-seated-deity",
+    "number": "06",
+    "label": "Work 06",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.27.jpeg",
+    "src": "/artwork/work-06-seated-deity.jpg",
+    "thumbSrc": "/artwork/thumbs/work-06-seated-deity.jpg",
+    "alt": "Graphite drawing of a four-armed goddess seated on a lotus holding prayer beads and a manuscript",
+    "room": "sacred",
+    "frame": "walnut",
+    "mediumNote": "Graphite on paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#c4cfd9",
+      "#a2a1a4",
+      "#715f4f",
+      "#463527"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -13.7,
+      "rotY": -1.5708,
+      "maxH": 2.36,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-07-crowned-deity",
+    "number": "07",
+    "label": "Work 07",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.25.jpeg",
+    "src": "/artwork/work-07-crowned-deity.jpg",
+    "thumbSrc": "/artwork/thumbs/work-07-crowned-deity.jpg",
+    "alt": "Detailed colored and graphite drawing of an ornate crowned deity with ochre face, red lips, and intricate jeweled ornaments",
+    "room": "sacred",
+    "frame": "gold",
+    "mediumNote": "Color & graphite on paper",
+    "width": 540,
+    "height": 719,
+    "aspectRatio": 0.751,
+    "orientation": "Portrait",
+    "palette": [
+      "#c4c5c2",
+      "#a29178",
+      "#8f7c65",
+      "#5e5149"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -17.4,
+      "rotY": 1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-08-clay-sculpture",
+    "number": "08",
+    "label": "Work 08",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.27 (1).jpeg",
+    "src": "/artwork/work-08-clay-sculpture.jpg",
+    "thumbSrc": "/artwork/thumbs/work-08-clay-sculpture.jpg",
+    "alt": "Photograph of a hand-sculpted dark clay Ganesha figure accented with golden ochre and vermilion markings",
+    "room": "sacred",
+    "frame": "charcoal",
+    "mediumNote": "Hand-sculpted clay (photograph)",
+    "width": 959,
+    "height": 1280,
+    "aspectRatio": 0.7492,
+    "orientation": "Portrait",
+    "palette": [
+      "#c2ccc0",
+      "#a1927d",
+      "#795f4d",
+      "#473b36"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -17.4,
+      "rotY": -1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-09-saree-portrait",
+    "number": "09",
+    "label": "Work 09",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.25 (1).jpeg",
+    "src": "/artwork/work-09-saree-portrait.jpg",
+    "thumbSrc": "/artwork/thumbs/work-09-saree-portrait.jpg",
+    "alt": "Mixed-media portrait combining a graphite-shaded woman with a crimson, royal blue, and gold painted saree beside a floral garland",
+    "room": "portraits",
+    "frame": "gold",
+    "mediumNote": "Graphite & paint on paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#cabdb3",
+      "#be987e",
+      "#846852",
+      "#4c1d2c"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -23.6,
+      "rotY": 1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-10-color-portrait",
+    "number": "10",
+    "label": "Work 10",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.29.27 (1).jpeg",
+    "src": "/artwork/work-10-color-portrait.jpg",
+    "thumbSrc": "/artwork/thumbs/work-10-color-portrait.jpg",
+    "alt": "Colored drawing portrait of a smiling bearded man wearing a dark shirt and wristwatch, resting his chin on his hand",
+    "room": "portraits",
+    "frame": "walnut",
+    "mediumNote": "Color drawing on sketchbook paper",
+    "width": 918,
+    "height": 1280,
+    "aspectRatio": 0.7172,
+    "orientation": "Portrait",
+    "palette": [
+      "#cbcaca",
+      "#b78a7b",
+      "#5b4946",
+      "#252427"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -23.6,
+      "rotY": -1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-11-framed-profile",
+    "number": "11",
+    "label": "Work 11",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.28.jpeg",
+    "src": "/artwork/work-11-framed-profile.jpg",
+    "thumbSrc": "/artwork/thumbs/work-11-framed-profile.jpg",
+    "alt": "Photograph of a framed graphite portrait of a bearded man in profile beside a plant and warm lantern",
+    "room": "portraits",
+    "frame": "brass-thin",
+    "mediumNote": "Graphite portrait (framed photograph)",
+    "width": 1049,
+    "height": 1280,
+    "aspectRatio": 0.8195,
+    "orientation": "Portrait",
+    "palette": [
+      "#e1cbb5",
+      "#b78f64",
+      "#71461f",
+      "#352411"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -27.4,
+      "rotY": 1.5708,
+      "maxH": 2.32,
+      "maxW": 1.95
+    }
+  },
+  {
+    "id": "work-12-smiling-portrait",
+    "number": "12",
+    "label": "Work 12",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.29 (1).jpeg",
+    "src": "/artwork/work-12-smiling-portrait.jpg",
+    "thumbSrc": "/artwork/thumbs/work-12-smiling-portrait.jpg",
+    "alt": "Graphite portrait of a smiling woman wearing a necklace with a small pendant",
+    "room": "portraits",
+    "frame": "walnut",
+    "mediumNote": "Graphite on paper",
+    "width": 720,
+    "height": 1280,
+    "aspectRatio": 0.5625,
+    "orientation": "Portrait",
+    "palette": [
+      "#c5bcb6",
+      "#bab1ab",
+      "#91877e",
+      "#3e322a"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -27.4,
+      "rotY": -1.5708,
+      "maxH": 2.38,
+      "maxW": 1.62
+    }
+  },
+  {
+    "id": "work-13-double-portrait",
+    "number": "13",
+    "label": "Work 13",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.29.jpeg",
+    "src": "/artwork/work-13-double-portrait.jpg",
+    "thumbSrc": "/artwork/thumbs/work-13-double-portrait.jpg",
+    "alt": "Graphite portrait depicting a man holding a young child",
+    "room": "portraits",
+    "frame": "walnut",
+    "mediumNote": "Graphite on paper",
+    "width": 959,
+    "height": 1280,
+    "aspectRatio": 0.7492,
+    "orientation": "Portrait",
+    "palette": [
+      "#ccbfb8",
+      "#ad9f9b",
+      "#7c6d66",
+      "#352924"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -31.2,
+      "rotY": 1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-14-couple-portrait",
+    "number": "14",
+    "label": "Work 14",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.30.jpeg",
+    "src": "/artwork/work-14-couple-portrait.jpg",
+    "thumbSrc": "/artwork/thumbs/work-14-couple-portrait.jpg",
+    "alt": "Photograph of a framed graphite portrait of a couple standing side by side",
+    "room": "portraits",
+    "frame": "charcoal",
+    "mediumNote": "Graphite portrait (framed photograph)",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#d8d8db",
+      "#b0afaf",
+      "#80756c",
+      "#2e2c2c"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -31.2,
+      "rotY": -1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-15-swan-botanical",
+    "number": "15",
+    "label": "Work 15",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.26.jpeg",
+    "src": "/artwork/work-15-swan-botanical.jpg",
+    "thumbSrc": "/artwork/thumbs/work-15-swan-botanical.jpg",
+    "alt": "Hand-painted magenta swan and crimson lilies on woven fabric stretched inside a wooden embroidery hoop",
+    "room": "mixed",
+    "frame": "gold",
+    "mediumNote": "Fabric painting on hoop",
+    "width": 965,
+    "height": 1034,
+    "aspectRatio": 0.9333,
+    "orientation": "Near-square",
+    "palette": [
+      "#c8c3c0",
+      "#b6a698",
+      "#8e7774",
+      "#7c4155"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -38.2,
+      "rotY": 1.5708,
+      "maxH": 2.24,
+      "maxW": 2.24
+    }
+  },
+  {
+    "id": "work-16-bougainvillea-dress",
+    "number": "16",
+    "label": "Work 16",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.29.20.jpeg",
+    "src": "/artwork/work-16-bougainvillea-dress.jpg",
+    "thumbSrc": "/artwork/thumbs/work-16-bougainvillea-dress.jpg",
+    "alt": "Pencil illustration of a smiling figure in a tiara dressed with real magenta bougainvillea petals photographed over greenery",
+    "room": "mixed",
+    "frame": "brass-thin",
+    "mediumNote": "Pencil & real petals (photograph)",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#b7a7a2",
+      "#7a6d48",
+      "#814245",
+      "#343422"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -38.2,
+      "rotY": -1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-17-fabric-hoop",
+    "number": "17",
+    "label": "Work 17",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.24.jpeg",
+    "src": "/artwork/work-17-fabric-hoop.jpg",
+    "thumbSrc": "/artwork/thumbs/work-17-fabric-hoop.jpg",
+    "alt": "Hand-painted red and blue comic character illustration on white ribbed fabric mounted in a wooden embroidery hoop",
+    "room": "mixed",
+    "frame": "charcoal",
+    "mediumNote": "Paint on ribbed fabric",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#bbc8d4",
+      "#b3b7b9",
+      "#9d958c",
+      "#4d3147"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -42.4,
+      "rotY": 1.5708,
+      "maxH": 2.32,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-18-painted-garment",
+    "number": "18",
+    "label": "Work 18",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.22.jpeg",
+    "src": "/artwork/work-18-painted-garment.jpg",
+    "thumbSrc": "/artwork/thumbs/work-18-painted-garment.jpg",
+    "alt": "Two-view collage showing front and back of a white polo shirt hand-painted with web motifs and a spider emblem",
+    "room": "mixed",
+    "frame": "charcoal",
+    "mediumNote": "Wearable fabric painting (collage)",
+    "width": 1024,
+    "height": 1279,
+    "aspectRatio": 0.8006,
+    "orientation": "Portrait",
+    "palette": [
+      "#c8d0d3",
+      "#b8c0c2",
+      "#a19d95",
+      "#6b4237"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -42.4,
+      "rotY": -1.5708,
+      "maxH": 2.32,
+      "maxW": 1.95
+    }
+  },
+  {
+    "id": "work-19-mandala-study",
+    "number": "19",
+    "label": "Work 19",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.23.jpeg",
+    "src": "/artwork/work-19-mandala-study.jpg",
+    "thumbSrc": "/artwork/thumbs/work-19-mandala-study.jpg",
+    "alt": "Intricate concentric graphite mandala drawing photographed beside warm lights, dried flowers, and pencils",
+    "room": "studies",
+    "frame": "gold",
+    "mediumNote": "Graphite on paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#b4997b",
+      "#907965",
+      "#7b6551",
+      "#4f3c25"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -49.0,
+      "rotY": 1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-20-ink-guitar",
+    "number": "20",
+    "label": "Work 20",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.30 (1).jpeg",
+    "src": "/artwork/work-20-ink-guitar.jpg",
+    "thumbSrc": "/artwork/thumbs/work-20-ink-guitar.jpg",
+    "alt": "Intricate black-ink patterned guitar surrounded by floral motifs and a musical staff with notes",
+    "room": "studies",
+    "frame": "charcoal",
+    "mediumNote": "Black ink on paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#bb9b80",
+      "#9b7559",
+      "#7a604f",
+      "#52433a"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -49.0,
+      "rotY": -1.5708,
+      "maxH": 2.35,
+      "maxW": 1.85
+    }
+  },
+  {
+    "id": "work-21-eye-study",
+    "number": "21",
+    "label": "Work 21",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.28 (1).jpeg",
+    "src": "/artwork/work-21-eye-study.jpg",
+    "thumbSrc": "/artwork/thumbs/work-21-eye-study.jpg",
+    "alt": "Close-up graphite study of expressive eyes with a teardrop bindi, floral brow ornaments, and hair detailing",
+    "room": "studies",
+    "frame": "walnut",
+    "mediumNote": "Graphite on paper",
+    "width": 1280,
+    "height": 959,
+    "aspectRatio": 1.3347,
+    "orientation": "Landscape",
+    "palette": [
+      "#e0dcdb",
+      "#d4d0cf",
+      "#a39f9e",
+      "#4a4644"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -53.0,
+      "rotY": 1.5708,
+      "maxH": 2.05,
+      "maxW": 2.75
+    }
+  },
+  {
+    "id": "work-22-calligraphy-eyes",
+    "number": "22",
+    "label": "Work 22",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.31.jpeg",
+    "src": "/artwork/work-22-calligraphy-eyes.jpg",
+    "thumbSrc": "/artwork/thumbs/work-22-calligraphy-eyes.jpg",
+    "alt": "Graphite sketch of expressive eyes and a diamond bindi paired with handwritten Telugu calligraphy",
+    "room": "studies",
+    "frame": "walnut",
+    "mediumNote": "Graphite & ink on paper",
+    "width": 1280,
+    "height": 960,
+    "aspectRatio": 1.3333,
+    "orientation": "Landscape",
+    "palette": [
+      "#f7e2d8",
+      "#d7b7ac",
+      "#b9a095",
+      "#92776d"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -53.0,
+      "rotY": -1.5708,
+      "maxH": 2.05,
+      "maxW": 2.75
+    }
+  },
+  {
+    "id": "work-23-narrative-montage",
+    "number": "23",
+    "label": "Work 23",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.30.22 (1).jpeg",
+    "src": "/artwork/work-23-narrative-montage.jpg",
+    "thumbSrc": "/artwork/thumbs/work-23-narrative-montage.jpg",
+    "alt": "Pencil sketchbook montage featuring Telugu calligraphy surrounded by silhouette figure vignettes and expressive hands",
+    "room": "studies",
+    "frame": "walnut",
+    "mediumNote": "Graphite on sketchbook paper",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": 0.75,
+    "orientation": "Portrait",
+    "palette": [
+      "#b4b5b3",
+      "#9c9c9a",
+      "#828281",
+      "#4a4442"
+    ],
+    "wallPos": {
+      "x": -6.72,
+      "y": 2.08,
+      "z": -56.8,
+      "rotY": 1.5708,
+      "maxH": 2.28,
+      "maxW": 1.75
+    }
+  },
+  {
+    "id": "work-24-campus-sketchbook",
+    "number": "24",
+    "label": "Work 24",
+    "sourceFile": "WhatsApp Image 2026-12-19 at 18.29.27.jpeg",
+    "src": "/artwork/work-24-campus-sketchbook.jpg",
+    "thumbSrc": "/artwork/thumbs/work-24-campus-sketchbook.jpg",
+    "alt": "Pencil sketchbook page collage depicting a sleeping figure, classroom, computer lab, bus, and trees",
+    "room": "studies",
+    "frame": "walnut",
+    "mediumNote": "Graphite on sketchbook paper",
+    "width": 720,
+    "height": 1280,
+    "aspectRatio": 0.5625,
+    "orientation": "Portrait",
+    "palette": [
+      "#bbb6b2",
+      "#9e9b96",
+      "#55473d",
+      "#0a090a"
+    ],
+    "wallPos": {
+      "x": 6.72,
+      "y": 2.08,
+      "z": -56.8,
+      "rotY": -1.5708,
+      "maxH": 2.28,
+      "maxW": 1.42
+    }
+  },
+  {
+    "id": "work-25-final-centerpiece",
+    "number": "25",
+    "label": "Work 25",
+    "sourceFile": "final.jpeg",
+    "src": "/artwork/work-25-final-centerpiece.jpg",
+    "thumbSrc": "/artwork/thumbs/work-25-final-centerpiece.jpg",
+    "alt": "Graphite and color devotional drawing depicting a man holding a smiling child with a red, yellow, and green garland, dark and gold attire, and Telugu lettering",
+    "room": "featured",
+    "frame": "gold",
+    "mediumNote": "Graphite & color on paper",
+    "width": 940,
+    "height": 1280,
+    "aspectRatio": 0.7344,
+    "orientation": "Portrait",
+    "palette": [
+      "#ded3cf",
+      "#c8bdb9",
+      "#9f8c6c",
+      "#5b4535"
+    ],
+    "wallPos": {
+      "x": 0.0,
+      "y": 2.38,
+      "z": -59.375,
+      "rotY": 0.0,
+      "maxH": 2.85,
+      "maxW": 2.25
+    }
+  }
+]
